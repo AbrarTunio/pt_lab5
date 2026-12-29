@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pentest Lab 05 Simulator — Enumeration &amp; Brute Force</title>
+  <meta name="description" content="Interactive, fully-simulated penetration testing lab: authentication enumeration and brute force. MUET BSCYS / CYS480.">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231f6feb'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='monospace'%3E%26gt;_%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="mark">&gt;_</div>
+        <div><h1>Pentest Lab 05</h1><div class="sub">Enumeration &amp; Brute Force</div></div>
+      </div>
+      <div class="course-meta">
+        <b>CYS480 · Penetration Testing</b><br>BSCYS · 8th Semester · Lab #05<br>
+        <span style="color:var(--ink-faint)">Interactive simulator — targets are local &amp; fake</span>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-bar"><span id="prog-fill"></span></div>
+        <div class="progress-label" id="prog-label">0 / 7 tasks · 0%</div>
+      </div>
+      <ul class="nav" id="nav"></ul>
+      <div class="legal"><b>Authorized use only.</b> These techniques are practised here against a consenting lab
+        target. Using them on systems you don't own or lack written permission to test is illegal.</div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <div class="topbar">
+        <div><div class="crumb" id="crumb">Getting started</div><h2 id="task-title">Lab Briefing</h2></div>
+        <div class="spacer"></div>
+        <button class="btn" id="btn-prev">← Prev</button>
+        <button class="btn primary" id="btn-next">Next →</button>
+      </div>
+      <div class="content">
+        <div id="panels"></div>
+        <div class="footer-nav">
+          <button class="btn ghost" onclick="document.getElementById('btn-prev').click()">← Previous task</button>
+          <button class="btn ghost" onclick="document.getElementById('btn-next').click()">Next task →</button>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="assets/sim.js"></script>
+</body>
+</html>
